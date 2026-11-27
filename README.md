@@ -7,8 +7,10 @@ Content-addressed cache of model outputs for repeatable evaluations. It hashes a
 
 ## Installation
 
+Not published to PyPI yet. Install it from GitHub:
+
 ```bash
-pip install trysac-eval-output-cache
+pip install "git+https://github.com/Trysac/u231-eval-output-cache"
 ```
 
 The import package is `eval_output_cache`.
